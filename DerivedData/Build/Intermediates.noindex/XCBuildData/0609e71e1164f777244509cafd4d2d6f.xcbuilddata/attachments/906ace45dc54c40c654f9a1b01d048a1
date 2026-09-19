@@ -1,0 +1,208 @@
+{
+  "" : {
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Gemma-master.dia",
+    "emit-module-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Gemma-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Gemma-master-emit-module.dia",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Gemma-master.swiftdeps"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Agent/AgentCore.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentCore~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Agent/AgentRouter.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/AgentRouter~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Agent/ExternalRecipeImport.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipeImport~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Agent/RecipePlanner.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/RecipePlanner~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Agent/Tool.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/Tool~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Agent/ToolRecipe.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/ChatStore.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ChatStore~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/ContentView.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/ExternalRecipePreview.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ExternalRecipePreview~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/GemmaApp.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/GemmaApp~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/HotKeyManager.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/OllamaService.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OllamaService~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Tools/CalculatorTool.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/CalculatorTool~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Tools/DateTimeTool.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/DateTimeTool~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Tools/MacActionTools.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/MacActionTools~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Tools/OpenAppTool.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/OpenAppTool~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Tools/SearchCredentials.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/Tools/WebSearchTool.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WebSearchTool~partial.swiftmodule"
+  },
+  "/Users/shaanil/Documents/Projects /Gemma/Gemma/WindowManager.swift" : {
+    "const-values" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager.swiftconstvalues",
+    "dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager.d",
+    "diagnostics" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager.dia",
+    "index-unit-output-path" : "/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager.o",
+    "llvm-bc" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager.bc",
+    "object" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager.o",
+    "swift-dependencies" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager.swiftdeps",
+    "swiftmodule" : "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/WindowManager~partial.swiftmodule"
+  }
+}

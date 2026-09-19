@@ -1,0 +1,18 @@
+"/Users/shaanil/Documents/Projects /Gemma/Gemma/Tools/SearchCredentials.swift":
+  dependencies: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.d"
+  const-values: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.swiftconstvalues"
+  swift-dependencies: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.swiftdeps"
+  object: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.o"
+  diagnostics: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/SearchCredentials.dia"
+"/Users/shaanil/Documents/Projects /Gemma/Gemma/Agent/ToolRecipe.swift":
+  swift-dependencies: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.swiftdeps"
+  diagnostics: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.dia"
+  dependencies: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.d"
+  object: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.o"
+  const-values: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/ToolRecipe.swiftconstvalues"
+"/Users/shaanil/Documents/Projects /Gemma/Gemma/HotKeyManager.swift":
+  swift-dependencies: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.swiftdeps"
+  diagnostics: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.dia"
+  object: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.o"
+  dependencies: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.d"
+  const-values: "/Users/shaanil/Documents/Projects /Gemma/DerivedData/Build/Intermediates.noindex/Gemma.build/Debug/Gemma.build/Objects-normal/arm64/HotKeyManager.swiftconstvalues"
