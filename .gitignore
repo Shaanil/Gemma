@@ -1,1 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode build products and local state
+DerivedData/
 .derived-data/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.dSYM
+*.dSYM.zip
+*.ipa
+
+# Profiling and test output
+*.profraw
+*.profdata
+*.xcresult
+
+# Gemma-generated local actions
+.gemma-actions/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example

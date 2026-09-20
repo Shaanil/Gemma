@@ -1,6 +1,0 @@
-Target dependency graph (3 targets)
-Target 'GemmaTests' in project 'Gemma'
-➜ Explicit dependency on target 'Gemma' in project 'Gemma'
-Target 'GemmaUITests' in project 'Gemma'
-➜ Explicit dependency on target 'Gemma' in project 'Gemma'
-Target 'Gemma' in project 'Gemma' (no dependencies)

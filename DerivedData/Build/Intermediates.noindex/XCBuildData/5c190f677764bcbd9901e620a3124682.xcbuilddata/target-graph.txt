@@ -1,2 +1,0 @@
-Target dependency graph (1 target)
-Target 'Gemma' in project 'Gemma' (no dependencies)
