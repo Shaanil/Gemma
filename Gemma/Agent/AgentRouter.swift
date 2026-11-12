@@ -6,7 +6,55 @@ enum AgentRoute: Equatable {
     case configureSearch
 }
 
+struct ToolRecognition: Equatable {
+    let tool: String
+    let title: String
+    let systemImage: String
+}
+
 enum AgentRouter {
+    static func recognition(for prompt: String) -> ToolRecognition? {
+        let text = prompt.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty else { return nil }
+        let routed = route(text)
+        if case .tool(let call) = routed { return recognition(forTool: call.tool) }
+        if routed == .configureSearch { return .init(tool: "web_search", title: "Web search", systemImage: "magnifyingglass") }
+
+        let lower = text.lowercased()
+        let prefixes: [(String, String)] = [
+            (#"^(?:open|launch)(?:\s|$)"#, "open_app"),
+            (#"^(?:play|start\s+(?:the\s+)?song)(?:\s|$)"#, "play_song"),
+            (#"^(?:message|msg|text|sms)(?:\s|$)"#, "compose_message"),
+            (#"^(?:send|share)\s+(?:this|it)(?:\s|$)"#, "share_whatsapp"),
+            (#"^(?:email|send\s+(?:an\s+)?email)(?:\s|$)"#, "compose_email"),
+            (#"^(?:call|phone|facetime)(?:\s|$)"#, "call_contact"),
+            (#"^(?:terminal|open\s+terminal)(?:\s|$)"#, "open_terminal"),
+            (#"^(?:make|create|write)\s+(?:a\s+)?(?:temp|temporary|action)(?:\s|$)"#, "action_file"),
+            (#"^(?:calculate|compute)(?:\s|$)"#, "calculator"),
+            (#"^(?:search|google|look\s+up)(?:\s|$)"#, "web_search")
+        ]
+        for (pattern, tool) in prefixes where matches(pattern, lower) { return recognition(forTool: tool) }
+        return nil
+    }
+
+    private static func recognition(forTool tool: String) -> ToolRecognition? {
+        let values: [String: (String, String)] = [
+            "open_app": ("Open app", "app.badge"),
+            "play_song": ("Music", "music.note"),
+            "compose_message": ("Messages", "message.fill"),
+            "share_whatsapp": ("WhatsApp share", "bubble.left.and.bubble.right.fill"),
+            "compose_email": ("Mail", "envelope.fill"),
+            "call_contact": ("Call", "phone.fill"),
+            "open_terminal": ("Terminal", "terminal.fill"),
+            "action_file": ("Action file", "doc.badge.plus"),
+            "calculator": ("Calculator", "function"),
+            "date_time": ("Date & time", "calendar"),
+            "web_search": ("Web search", "magnifyingglass")
+        ]
+        guard let value = values[tool] else { return nil }
+        return ToolRecognition(tool: tool, title: value.0, systemImage: value.1)
+    }
+
     static func route(_ prompt: String) -> AgentRoute {
         let text = prompt.trimmingCharacters(in: .whitespacesAndNewlines)
             .replacingOccurrences(of: #"^(?:please\s+)?(?:can|could|would)\s+you\s+|^please\s+"#, with: "", options: [.regularExpression, .caseInsensitive])
@@ -96,7 +144,7 @@ enum AgentRouter {
     }
 
     private static func whatsAppShareCommand(_ text: String) -> String? {
-        capture(#"^(?:send|share)\s+(?:this|it)\s+(?:to\s+)?(.+?)\s+(?:on|through|via)\s+whatsapp[.!?]?$"#, text)
+        capture(#"^(?:send|share)\s+(?:this|it)\s+(?:(?:to|with)\s+)?(.+?)\s+(?:on|through|via)\s+whatsapp[.!?]?$"#, text)
             ?? capture(#"^(?:send|share)\s+(?:this|it)\s+(?:to|with)\s+(.+?)[.!?]?$"#, text)
     }
 

@@ -3,7 +3,7 @@ import Security
 
 enum SearchCredentials {
     private static let service = "Gemma.WebSearch"
-    private static let account = "tavily"
+    private static let account = ""
 
     static func load() -> String? {
         var query = baseQuery

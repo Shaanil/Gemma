@@ -3,6 +3,7 @@ import AppKit
 import Testing
 @testable import Gemma
 
+@Suite(.serialized)
 @MainActor
 struct AgentTests {
     @Test func macAppRequestsHandlePolitenessAndCommonAliases() {
@@ -38,6 +39,14 @@ struct AgentTests {
         #expect(AgentRouter.route("terminal run tests") == .tool(.init(tool: "open_terminal", arguments: ["request": "run tests"])))
         #expect(AgentRouter.route("send this to Alex") == .tool(.init(tool: "share_whatsapp", arguments: ["recipient": "Alex"])))
         #expect(AgentRouter.route("share it with Alex via WhatsApp") == .tool(.init(tool: "share_whatsapp", arguments: ["recipient": "Alex"])))
+    }
+
+    @Test func recognizesToolsWhileTypingWithoutExecutingThem() {
+        #expect(AgentRouter.recognition(for: "open ")?.tool == "open_app")
+        #expect(AgentRouter.recognition(for: "msg Alex saying")?.systemImage == "message.fill")
+        #expect(AgentRouter.recognition(for: "send this to")?.tool == "share_whatsapp")
+        #expect(AgentRouter.recognition(for: "calculate 2 +")?.tool == "calculator")
+        #expect(AgentRouter.recognition(for: "explain DNS") == nil)
     }
 
     @Test func communicationTargetsRequireAContactUnlessTheyArePhoneNumbers() {

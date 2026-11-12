@@ -6,17 +6,18 @@ extension Notification.Name {
 }
 
 private final class LauncherPanel: NSPanel {
+    var hidesWhenResigned = true
     override var canBecomeKey: Bool { true }
     override var canBecomeMain: Bool { false }
     override func resignKey() {
         super.resignKey()
-        orderOut(nil)
+        if hidesWhenResigned { orderOut(nil) }
     }
 }
 
 final class WindowManager {
     static let shared = WindowManager()
-    private var panel: NSPanel?
+    private var panel: LauncherPanel?
     private var expanded = false
     private init() {}
 
@@ -32,6 +33,13 @@ final class WindowManager {
         panel.makeKeyAndOrderFront(nil)
         panel.orderFrontRegardless()
         NotificationCenter.default.post(name: .gemmaWindowOpened, object: nil)
+    }
+
+    func showForUITesting() {
+        if panel == nil { createPanel() }
+        panel?.hidesWhenResigned = false
+        panel?.hidesOnDeactivate = false
+        show()
     }
 
     func hide() { panel?.orderOut(nil) }

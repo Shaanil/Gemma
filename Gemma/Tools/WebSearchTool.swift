@@ -7,7 +7,7 @@ protocol SearchProvider {
 struct TavilySearchProvider: SearchProvider {
     var session: URLSession = .shared
     var apiKey: () -> String? = { SearchCredentials.load() }
-  
+
     struct Response: Decodable {
         struct Result: Decodable {
             let title: String

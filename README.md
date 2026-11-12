@@ -5,18 +5,20 @@ A minimal macOS menubar assistant. Type a request and get a result. Qwen 3 1.7B 
 Start Ollama with `qwen3:1.7b` installed, then run the Gemma scheme in Xcode.
 
 - Click the menubar sparkle or press **Option–Space**.
+- As you type a recognized action, the sparkle changes into its tool icon; nothing runs until you press **Return**.
 - Type a question and press **Return**.
 - Press **Return twice within 350 ms** to search the typed text on Google in your default browser. Single Return waits briefly to distinguish the two actions.
 - Right-click (or Control-click) the menubar sparkle and choose **Quit Gemma** to exit.
 - Use the small grid button or type **/tools** to browse built-in commands and saved tools. Use arrow keys and Return to choose one, then add your input.
-- Click the clipboard button before Return to include the current clipboard with the prompt. Use `{{clipboard}}` in a prompt to place the copied text exactly therem.
+- Type **/history** to review and reuse your last 50 typed requests, or press **Up Arrow** from the prompt. History stays on this Mac and can be cleared from the history view.
+- Click the clipboard button before Return to include the current clipboard with the prompt. Use `{{clipboard}}` in a prompt to place the copied text exactly there.
 - Type **workflows** to see practical Mac + LLM usage patterns.
 - Use **Stop** or **⌘.** to cancel an answer, and **Copy answer** to copy the result.
 - The answer appears below. Select text to copy it.
 - Edit the question and press Return to replace the answer.
 - Press **Escape** or click outside to dismiss the launcher.
 
-Each question is independent. Generated tool definitions are saved locally; their inputs and outputs are not saved. No chat history or permanent toolbar. Local generation goes to Ollama at `127.0.0.1:11434` using `qwen3:1.7b`.
+Each question is independent. The last 50 prompts you type are stored locally for reusable request history; clipboard-expanded content and answers are not added to that history. Generated tool definitions are also saved locally, while their inputs and outputs are not. There is no conversation transcript or permanent toolbar. Local generation goes to Ollama at `127.0.0.1:11434` using `qwen3:1.7b`.
 
 ## Try it
 

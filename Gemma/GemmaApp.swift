@@ -15,6 +15,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let popover = NSPopover()
 
     func applicationDidFinishLaunching(_ notification: Notification) {
+        let process = ProcessInfo.processInfo
+        let isUITesting = process.arguments.contains("-UITesting")
+        let isUnitTesting = process.environment["XCTestConfigurationFilePath"] != nil
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         statusItem = item
         if let button = item.button {
@@ -26,7 +29,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
         popover.behavior = .transient
         popover.contentViewController = NSHostingController(rootView: ContentView().frame(width: 440))
-        HotKeyManager.shared.register()
+        if isUITesting {
+            WindowManager.shared.showForUITesting()
+        } else if !isUnitTesting {
+            HotKeyManager.shared.register()
+        }
     }
 
     @objc private func statusClicked(_ sender: NSStatusBarButton) {

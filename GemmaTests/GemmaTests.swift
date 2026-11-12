@@ -4,6 +4,23 @@ import Testing
 
 @MainActor
 struct GemmaTests {
+    @Test func requestHistoryIsBoundedDeduplicatedAndLocal() throws {
+        let suite = "GemmaTests.RequestHistory.\(UUID().uuidString)"
+        let defaults = try #require(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let history = RequestHistoryStore(defaults: defaults, limit: 3)
+
+        history.record("first request")
+        history.record("second request")
+        history.record("first request")
+        history.record("third request")
+        history.record("fourth request")
+
+        #expect(history.load() == ["fourth request", "third request", "first request"])
+        history.clear()
+        #expect(history.load().isEmpty)
+    }
+
     @Test func emptyPromptDoesNotSend() {
         let store = ChatStore()
         store.draft = "  \n "

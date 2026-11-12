@@ -12,9 +12,11 @@ final class ChatStore: ObservableObject {
     @Published private(set) var sources: [WebSource] = []
     @Published var needsSearchKey = false
     @Published var includeClipboard = false
+    @Published private(set) var requestHistory: [String]
     private var task: Task<Void, Never>?
     private var requestID: UUID?
     private let agent: AgentCore
+    private let historyStore: RequestHistoryStore
     let externalImport: ExternalRecipeImport
     private var importTask: Task<Void, Never>?
 
@@ -28,6 +30,7 @@ final class ChatStore: ObservableObject {
     var toolShortcuts: [ToolShortcut] {
         [ToolShortcut(title: "Calculate", detail: "Arithmetic without the model", command: "calculate "),
          .init(title: "Mac workflows", detail: "Useful patterns for Mac + LLM work", command: "workflows"),
+         .init(title: "Request history", detail: "Review and reuse your last 50 typed requests", command: "/history"),
          .init(title: "Explain clipboard", detail: "Turn on clipboard, then explain copied text", command: "explain this"),
          .init(title: "Fix clipboard", detail: "Turn on clipboard, then propose a fix", command: "fix this"),
          .init(title: "Task cycle", detail: "Plan action, sub-workstreams, and validation", command: "build a task cycle for "),
@@ -55,9 +58,11 @@ final class ChatStore: ObservableObject {
         cancelImport()
     }
 
-    init(agent: AgentCore? = nil) {
+    init(agent: AgentCore? = nil, historyStore: RequestHistoryStore = RequestHistoryStore()) {
         let agent = agent ?? AgentCore()
         self.agent = agent
+        self.historyStore = historyStore
+        self.requestHistory = historyStore.load()
         self.externalImport = agent.makeExternalImport()
     }
 
@@ -80,6 +85,9 @@ final class ChatStore: ObservableObject {
         let rawPrompt = draft.trimmingCharacters(in: .whitespacesAndNewlines)
         let prompt = Self.prompt(rawPrompt, includingClipboard: includeClipboard)
         guard !prompt.isEmpty else { return }
+        if !["/tools", "/history"].contains(rawPrompt.lowercased()) {
+            requestHistory = historyStore.record(rawPrompt)
+        }
         cancelImport()
         task?.cancel()
         let id = UUID()
@@ -112,6 +120,11 @@ final class ChatStore: ObservableObject {
             status = ""
             task = nil
         }
+    }
+
+    func clearHistory() {
+        historyStore.clear()
+        requestHistory = []
     }
 
     func connectSearch(_ key: String) {
